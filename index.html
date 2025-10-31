@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções</title>
+    <style>
+        body {
+            background-color: 	#011f4b;
+            color: rgb(179,205,224);
+        }
+        input[type="button"]{
+            background-color: rgb(0, 0, 0);
+            color: aliceblue;
+            padding: 15px;
+            border-radius: 10px;
+        }
+            div {
+                background-color: #011f4b;
+                color: rgb(255, 255, 255);
+                font-size: 20px;
+            }
+    </style>
+</head>
+<body>
+    <h1>Funções</h1>
+    <input type="button" value="Saudação" onclick="Saudar()">
+    <input type="button" value="Elogiar" onclick="Elogiar()">
+    <input type="button" value="Criticar" onclick="Criticar()">
+    <input type="button" value="Curso" onclick="Curso()">
+    <div id="mensagem"></div>
+    <input type="button" value="Cor 1 " onclick="MudarCor(1)">
+    <input type="button" value="Cor 2" onclick="MudarCor(2)">
+    <input type="button" value="Cor 3" onclick="MudarCor(3)">
+    <input type="number" id="nro">
+    <input type="button" value="Dobro" onclick="Dobro()">
+    </div id="resultado"></div>
+    <script>
+        function Dobro() {
+         let nro=Number(document.getElementById("nro").value)
+           let Dobro= nro * 2
+           let resultado=document.getElementById("resultado")
+           resultado.innerHTML = "O dobro é "+Dobro
+        
+        }
+        function MudarCor(cor) {
+            let fundo = document.body
+            if (cor==1)
+                fundo.style.backgroundColor = "#ffffff"
+            else if (cor==2)
+                fundo.style.backgroundColor = "#f1f2e0"
+            else
+                fundo.style.backgroundColor = "#4f00b1"
+        }
+        function Saudar() {
+            //alert("Boa nite! Bem vindo ao curso!")
+            //DOM - document object Model
+            let msg = document.getElementById("mensagem")
+            msg.innerHTML = "Boa noite! Bem vindo ao curso"
+        }
+        function Elogiar() {
+            //alert("Você é muito inteligente!")
+             let msg = document.getElementById("mensagem")
+            msg.innerHTML = "Você é muito inteligente!"
+        }
+        function Criticar() {
+            //alert("Você deve de esforçar mais!!")
+              let msg = document.getElementById("mensagem")
+            msg.innerHTML = "Você deve de esforçar mais!!"
+            
+        }
+        function Curso() {
+            //alert("Você esta no curso de Tecnico de informatica para internet!!")
+               let msg = document.getElementById("mensagem")
+            msg.innerHTML = "Você esta no curso de Tecnico de informatica para internet!!"
+        }
+    </script>
+    
+</body>
+</html>
